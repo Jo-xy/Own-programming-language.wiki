@@ -24,8 +24,14 @@
 
 
 ## time
-coming soon...
-
+* time.time("%H:%M:%S");
+   * positional argument is printed
+   * it can be every text, %H, %M and %S get converted to hours, minutes and seconds
+* time.date("%Y %M %D")
+   * positional argument is printed
+   * it can be every text, %Y, %M and %D get converted to year, month and day (as numbers)
+* time.calendar();
+    * shows a string to describe current day (Sun Jan 2 2022)
 
 ## operators
 coming in future...
