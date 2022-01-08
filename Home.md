@@ -26,7 +26,7 @@
 ## Calculations
 * calc 1+23.5/17-0.765
 * keyword calc
-* calculation: use '+' '-' '*' '/'(or ':')
+* calculation: use  +  -  *  / (or ':')
 * brackets are not allowed yet
 
 
