@@ -3,7 +3,7 @@
 ## Module list:
 * Console
 * Variables
-* (operators)
+* Calculations
 * time
 
 
@@ -23,6 +23,13 @@
 * when handling the variable, the 'var' isn´t needed
 
 
+## Calculations
+* calc 1+23.5/17-0.765
+* keyword calc
+* calculation: use '+' '-' '*' '/'(or ':')
+* brackets are not allowed yet
+
+
 ## time
 * time.time("%H:%M:%S");
    * positional argument is printed
@@ -32,6 +39,3 @@
    * it can be every text, %Y, %M and %D get converted to year, month and day (as numbers)
 * time.calendar();
     * shows a string to describe current day (Sun Jan 2 2022)
-
-## operators
-coming in future...
