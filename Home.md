@@ -19,7 +19,7 @@
 
 ## Variables
 * use 'var name' for creating it. It has automatically an Empty-obj as value.
-* to give it a specific value, write 'var name = "This is a value"'
+* to give it a specific value, write `var name = "This is a value"`
 * a variable isn´t bound to a specific datatype
 * when handling the variable, the 'var' isn´t needed
 
