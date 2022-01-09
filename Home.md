@@ -39,7 +39,7 @@ end CodeBlockName;
 * first 'if'-keyword
 * then, task to check ('<', '>', 'in', '==' operators or none are allowed, but only one comparison)
 * after this, the name of the codeBlock
-* When the If-Block should end, write `end name` to go on as usual after this
+* When the If-Block should end, write `end name;` to go on as usual after this
 
 
 
