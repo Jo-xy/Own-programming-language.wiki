@@ -1,15 +1,16 @@
 # Welcome to the CTA wiki!
 
 ## Module list:
-* Console (standard)
-* Variables (standard)
-* Calculations (standard)
-* If (standard)
+* If you want to import all standart things, import NORMALS
+* Console (normal)
+* Variables (normal)
+* Calculations (normal)
+* If (normal)
 * time
 
 
 ## Console
-* `Console.read(<msg="What is 1+1? "><datatype="int">);`
+* `Console.read(msg="What is 1+1? ", datatype="int");`
     * msg-parameter: shows the argument when expecting user-input
     * datatype: converts input automatically to given datatype, if that´s possible
 
