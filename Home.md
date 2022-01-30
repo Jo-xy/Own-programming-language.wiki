@@ -81,3 +81,8 @@ end CodeBlockName;
   `Console.out(getIndex(numbers, 0))`
    --> 1
    --> 42
+
+
+## list constructor
+* write `[:5]` to create a list with 5 times None inside
+* write `[:5:"Hi"]` to crate a list with 5 times "Hi" inside
