@@ -64,8 +64,8 @@ end CodeBlockName;
     1. the list object
     2. the index you´re looking for (as int (can also be negative))
 * try this:
-  `var numbers = [1, 2, 45, 765, 631, 85.5];
-   Console.out(getIndex(numbers, 0));`
+  `var numbers = [1, 2, 45, 765, 631, 85.5];`
+  `Console.out(getIndex(numbers, 0));`
    --> 1
 
 
@@ -75,9 +75,9 @@ end CodeBlockName;
     2. the index of the value you want to change (as int (can also be negative))
     3. the new value
 * try this:
-  `var numbers = [1, 2, 45, 765, 631, 85.5];
-   Console.out(getIndex(numbers, 0));
-   setIndex(numbers, 0, 42);
-   Console.out(getIndex(numbers, 0))`
+  `var numbers = [1, 2, 45, 765, 631, 85.5];`
+  `Console.out(getIndex(numbers, 0));`
+  `setIndex(numbers, 0, 42);`
+  `Console.out(getIndex(numbers, 0))`
    --> 1
    --> 42
